@@ -1,0 +1,35 @@
+System Report - Thu Oct 16 10:09:54 AM IST 2025
+-------------------------
+Disk usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           775M  2.4M  773M   1% /run
+/dev/sda2       915G   19G  850G   3% /
+tmpfs           3.8G   51M  3.8G   2% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+efivarfs        256K  229K   23K  91% /sys/firmware/efi/efivars
+/dev/sda1       1.1G  6.2M  1.1G   1% /boot/efi
+tmpfs           775M  148K  775M   1% /run/user/1000
+
+Memory info:
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       3.1Gi       630Mi       516Mi       4.6Gi       4.4Gi
+Swap:          4.0Gi       256Ki       4.0Gi
+
+CPU info:
+Model name:                           Intel(R) Core(TM) i3-10110U CPU @ 2.10GHz
+
+Top 5 mem process:
+    PID COMMAND         %MEM
+   6512 soffice.bin      6.1
+   8522 chrome           5.4
+   8876 whatsapp-linux-  5.2
+   2216 gnome-shell      4.2
+   6746 chrome           4.2
+
+Top 5 cpu process:
+    PID COMMAND         %CPU
+   8522 chrome           3.9
+   2216 gnome-shell      3.6
+   8876 whatsapp-linux-  3.4
+   8710 whatsapp-linux-  1.9
+   1009 snapd            1.6
